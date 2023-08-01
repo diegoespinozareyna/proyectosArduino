@@ -4,6 +4,8 @@ from mi_obs import MiOBS
 import os
 import json
 
+import utils.transport
+import utils.session
 def leerArchivo(archivo):
     try:
         with open(archivo) as f:
